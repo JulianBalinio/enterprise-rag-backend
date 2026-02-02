@@ -1,0 +1,9 @@
+POLÍTICA DE REEMBOLSOS - EMPRESA JULIÁN BALIÑO
+
+Los reembolsos de software solo se procesan si se solicitan dentro de los primeros 12 días hábiles.
+
+El código de autorización para devoluciones especiales es: REFUND-99-ALPHA.
+
+El contacto directo para reclamos de nivel 2 es el ingeniero Guillermo Burriel con extensión 14.
+
+PROYECTO INTERNO: X-RAY NEBULA Este proyecto utiliza una arquitectura de microservicios con Java 21 y Spring Boot. El despliegue se realiza los martes a las 03:00 AM para minimizar el impacto en los usuarios de Argentina. El servidor de staging se encuentra en la IP 192.168.1.250.
